@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Patcher Local",
+  "version": "0.1",
+  "description": "Patchs lokal im angegebenen Git-Verzeichnis anwenden",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": [],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
